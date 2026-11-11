@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3edbe153ce803aa4cb66732a3c588f1d, type: 3}
+  m_Name: Player
+  m_EditorClassIdentifier: 
+  _sprites:
+  - {fileID: 1524151538, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: 990918777, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -1452128366, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -2061557866, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -305720536, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -304671391, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -1697890829, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -1820072325, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -438803620, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -903211996, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: 1255359907, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: 571891509, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -1194859581, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -1400656018, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -2079668848, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  - {fileID: -786713334, guid: 029c1e536701a7d46a2a9fa1eacdd9e6, type: 3}
+  _health: 100
+  _attack: 15
+  _moveSpeed: 15
+  _reward:
+    _max: 0
+    _min: 0
+  _weapons:
+  - {fileID: 11400000, guid: 837704560ac66ed4b891fe645dac8570, type: 2}
+  - {fileID: 11400000, guid: 2b1d3fab905bdec49bb994c446988497, type: 2}
+  - {fileID: 11400000, guid: dada8368221c0ff4b943552b5b9db989, type: 2}
+  - {fileID: 11400000, guid: 051624f230dac3349a082636dfaa2f86, type: 2}
+  - {fileID: 11400000, guid: 1228e8b02b8a665498b06262df775f53, type: 2}
+  - {fileID: 11400000, guid: e5b12eb21de86814c973896c82ea3d41, type: 2}
+  _deadAnim: {fileID: 0}
+  _collisionSize: {x: 0.3, y: 0.5}
