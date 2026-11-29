@@ -1,0 +1,9 @@
+# Unity 项目编码约定
+# Visual Studio / VS Code / Rider 都会读取本文件，保存 .cs 时自动使用 UTF-8 with BOM。
+# 带 BOM 是为了让中文 Windows 上的 Visual Studio 明确识别为 UTF-8，
+# 避免它按 GBK(ANSI) 解读并回存，导致中文注释变乱码。
+
+root = true
+
+[*.cs]
+charset = utf-8-bom

@@ -1,0 +1,15 @@
+# 忽略所有文件/文件夹，仅保留下面列出的白名单
+*
+
+# 白名单
+!.gitignore
+!README.md
+!README_PIC/
+!README_PIC/**
+!Assets/
+!Assets/**
+!Packages/
+!Packages/**
+!ProjectSettings/
+!ProjectSettings/**
+!.editorconfig
